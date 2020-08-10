@@ -1,6 +1,6 @@
 # 如何从源码编译 Fabric Carpet .jar 文件
 
-紧随潮流，快人一步。我更建议你等发布。
+紧随潮流，快人一步。（我更建议你等正式版发布。）
 
 1) clone 你想编译的 branch 到你电脑上。比如，你想编译 1.15.2 的话，那是我们的 master branch，如果是最新的 1.16 版本的话，到 1.16 branch，点 code -> download zip 就行。你会用 git 的话更好。
 2) 解压。
