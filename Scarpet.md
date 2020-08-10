@@ -38,6 +38,8 @@ Scarpet 现在支持以下的编辑器：
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
 
-##更新日志
+## 更新日志
 
 摸了。等有空和文档一起翻译。
+
+本篇由 @Encrypia 翻译。
