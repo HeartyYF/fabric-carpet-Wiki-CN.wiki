@@ -1,15 +1,15 @@
-欢迎来到 carpet wiki 的简中翻译界面！[原文](https://github.com/gnembon/fabric-carpet/wiki)
+欢迎来到 Carpet Wiki 的简中翻译界面！[原文](https://github.com/gnembon/fabric-carpet/wiki)
 
-# carpet 是干啥用的？
+# Carpet 是干啥用的？
 
-carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够让你在游戏的技术角度完全控制那些重要的东西。
+Carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够让你在游戏的技术角度完全控制那些重要的东西。
 
     使用 /tick warp 指令加速游戏测试自动化农场，
     之后使用 hopperCounters 查看产物的详细分类。
     使用 /log 实时查看服务器生物容量、TPS 等等。
     启用 movableBlockEntities 让活塞推动方块实体（比如箱子）。
     修了好多好多东西。
-在 [youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4) 上查看有关每个指令和设置的解释。什么，你说搬运到B站？下次一定。
+在 [YouTube](https://www.youtube.com/watch?v=Lt-ooRGpLz4) 上查看有关每个指令和设置的解释。什么，你说搬运到B站？下次一定。
 
 ## 只能装在客户端上吗？
 
@@ -29,12 +29,12 @@ carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够
 
 ## [服务端管理和 carpet.conf 文件](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/wiki/Server-Configuration-File-(carpet.conf))
 
-# scarpet 脚本
+# Scarpet 脚本
 
 学习 [scarpet 脚本](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/wiki/Scarpet) 很重要，但是难度并不大。以下几个页面可以在游戏中帮你学习。
 
 ### [如何画球](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/wiki/How-to-Draw-a-Sphere)
 
-### [小巧的 Youtube 播放列表，展示了 scarpet 的功能](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg) 下下下次再说吧。
+### [小巧的 YouTube 播放列表，展示了 Scarpet 的功能](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg) 下下下次再说吧。
 
-它展示了 scarpet 的能力，以及如何让它达到你想要的效果。
+它展示了 Scarpet 的能力，以及如何让它达到你想要的效果。
