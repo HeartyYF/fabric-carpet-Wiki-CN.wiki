@@ -1,5 +1,5 @@
 # carpet-extra
-关于 Carpet 的额外特性，请见[这里](https://github.com/gnembon/fabric-carpet)。
+关于 Carpet 的额外特性，请见[这里](https://github.com/gnembon/carpet-extra)。
 
 要先装 fabric-carpet 才能用。
 
