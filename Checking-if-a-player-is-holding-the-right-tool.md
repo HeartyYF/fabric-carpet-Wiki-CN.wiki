@@ -22,7 +22,7 @@ __holding_hoe(player) -> (
 )
 ```
 
-这个方法管用，但是太笨、太丑。幸运的是 scarpet 支持正则表达式匹配（如果你不知道什么是正则表达式，网上有很多教程可供参考），可以简化在 id 中查找某个字符串的过程。在这个例子中，所有锄的 id 中都包含 `_hoe` ，所以我们只要用 `～` [运算符](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/language/Operators.md#matching-operator-)就可以在 id 中查找这个子串：
+这个方法管用，但是太笨、太丑。幸运的是 Scarpet 支持正则表达式匹配（如果你不知道什么是正则表达式，网上有很多教程可供参考），可以简化在 ID 中查找某个字符串的过程。在这个例子中，所有锄的 id 中都包含 `_hoe` ，所以我们只要用 `～` [运算符](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/language/Operators.md#matching-operator-)就可以在 id 中查找这个子串：
 
 ```java
 __holding_hoe(player) -> (
