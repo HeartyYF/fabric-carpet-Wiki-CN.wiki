@@ -1,9 +1,9 @@
 # carpet-extra
-地毯的额外特性，请见[这里](https://github.com/gnembon/fabric-carpet)
+关于 Carpet 的额外特性，请见[这里](https://github.com/gnembon/fabric-carpet)。
 
 要先装 fabric-carpet 才能用。
 
-由于 autoCraftingTable 功能的实现方式，如果你正在使用其他需要使用 fabric-api 的模组（顺便提一嘴，地毯不需要），而你的服务端装了 carpet-extra，客户端也必须使用相同的模组配置。如果你只使用 carpet 风格的模组，任意兼容原版的客户端都可以连接到服务器。
+由于 autoCraftingTable 功能的实现方式，如果你正在使用其他需要使用 fabric-api 的模组（顺便提一嘴，Carpet 不需要），而你的服务端装了 carpet-extra，客户端也必须使用相同的模组配置。如果你只使用 Carpet 风格的模组，任意兼容原版的客户端都可以连接到服务器。
 
 # Carpet Extra 特性
 ## accurateBlockPlacement
