@@ -22,21 +22,21 @@ Scarpet 内置在地毯模组中。你可以在[原 repo 中的 release 页](htt
 
 ### 教练！我想学 Scarpet，但是没有集成环境？
 
-没问题！[这里](https://www.github.com/gnembon/fabric-carpet/tree/master/docs/scarpet/Documentation.md)有详细的说明文档。只要愿意花时间练习，你会成功的。毅力是成功的基石。（此刻我感觉我苏格拉底上身了）（文档啥时候翻译？我也不知道，等有空再说吧。）
+没问题！[这里](https://www.github.com/HeartyYF/fabric-carpet-Wiki-CN/tree/master/docs/scarpet/Documentation.md)有详细的说明文档。只要愿意花时间练习，你会成功的。毅力是成功的基石。（此刻我感觉我苏格拉底上身了）（文档已经在翻译中了。）
 
 #### 如何让开发变得更简单？
 
 Scarpet 现在支持以下的编辑器：
 
-* [Notepad++](https://github.com/gnembon/fabric-carpet/tree/master/docs/scarpet/resources/editors/npp) (作者：gnembon): 获取最新版本
+* [Notepad++](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/tree/master/docs/scarpet/resources/editors/npp) (作者：gnembon): 获取最新版本
 
-* [IntellijIDEA](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/resources/editors/idea/Idea.md) （作者：gnembon): 阅读说明文档
+* [IntellijIDEA](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/blob/master/docs/scarpet/resources/editors/idea/Idea.md) （作者：gnembon): 阅读说明文档
 
 * [VScode](https://github.com/ImUrX/vscode-scarpet/releases) (作者：Uriel/ImUrX): 获取最新版本并将其安装在 VSCode 中。如果不会的话可以参考 Readme 中的安装教程。
 
 ## 说明文档与例程
 
-[Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
+[Scarpet API docs](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/blob/master/docs/scarpet/Documentation.md)
 
 ## 更新日志
 
