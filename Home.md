@@ -35,6 +35,6 @@ Carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够
 
 ### [如何画球](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/wiki/How-to-Draw-a-Sphere)
 
-### [小巧的 YouTube 播放列表，展示了 Scarpet 的功能](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg) 下下下次再说吧。
+### [小巧的 YouTube 播放列表，展示了 Scarpet 的功能](https://www.youtube.com/playlist?list=PLgA6K3wO5hB7gVZ8U4igB835jxkLPmCDM) 下下下次再说吧。
 
 它展示了 Scarpet 的能力，以及如何让它达到你想要的效果。
