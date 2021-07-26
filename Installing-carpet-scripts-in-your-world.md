@@ -1,6 +1,6 @@
 ## 获取脚本
 ### scarpet 脚本的 repo
-要安装脚本，得先有脚本。你可以翻翻 [scarpet repository](https://github.com/gnembon/scarpet) 看看有没有你感兴趣的脚本。如果你已经对 scarpet 脚本有个大概了解，那 repo 中的脚本就不言自明了，不过如果没有了解的话，你可以看看这些[视频](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg)，这些视频展示了你能用 scarpet 干什么，并且解释了这些脚本是怎么工作的。目前这些视频都在某个不存在的网站上，不过大概几个月之后它们就会被翻译掉。
+要安装脚本，得先有脚本。你可以翻翻 [scarpet repository](https://github.com/gnembon/scarpet) 看看有没有你感兴趣的脚本。如果你已经对 scarpet 脚本有个大概了解，那 repo 中的脚本就不言自明了，不过如果没有了解的话，你可以看看这些[视频](https://www.youtube.com/playlist?list=PLAMmEWZKDdq4CpHhf3As5mPsA4O07eiHp)，这些视频展示了你能用 scarpet 干什么，并且解释了这些脚本是怎么工作的。目前这些视频都在某个不存在的网站上，不过大概几个月之后它们就会被翻译掉。
 ### 自己写点什么
 目前有对 Notepad++，Intellij IDEA 关键字集和 Vscode 自动补全的 scarpet 编辑器支持，不过如果有了更多的支持、而这个页面又没有及时更新的话，请查看[此处](https://github.com/gnembon/scarpet#editor-support)；从中选一个你最喜欢的编辑器，开工吧！
 ## 文件鬼把戏
