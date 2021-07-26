@@ -29,7 +29,7 @@ Carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够
 ## 咋弄几个假人出来、模拟实际情况啊？
 
 [哔哩哔哩（熟肉）](https://www.bilibili.com/video/BV1hE411D7um?t=1685s)<br>
-[Youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4&t=1685s]
+[Youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4&t=1685s)
 
 >对，还是这个视频，在第 1685 秒。下次也不一定。
 
