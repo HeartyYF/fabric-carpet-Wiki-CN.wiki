@@ -9,7 +9,7 @@ Carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够
     使用 /log 实时查看服务器生物容量、TPS 等等。
     启用 movableBlockEntities 让活塞推动方块实体（比如箱子）。
     修了好多好多东西。
-在 [YouTube](https://www.youtube.com/watch?v=Lt-ooRGpLz4) 上查看有关每个指令和设置的解释。什么，你说搬运到B站？下次一定。
+在 [YouTube](https://www.youtube.com/watch?v=Lt-ooRGpLz4) 上查看有关每个指令和设置的解释。~~什么，你说搬运到B站？下次一定。~~其实已经搬运了 [哔哩哔哩](https://www.bilibili.com/video/BV1hE411D7um)
 
 ## 只能装在客户端上吗？
 
@@ -21,11 +21,17 @@ Carpet（以下均称作地毯）是适用于原版 Minecraft 的模组，能够
 
 ## 怎么用啊？我想学习一个。
 
-<https://www.youtube.com/watch?v=Lt-ooRGpLz4> 对，还是刚刚那个视频。下次一定。
+[哔哩哔哩（熟肉）](https://www.bilibili.com/video/BV1hE411D7um)
+[Youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4)
+
+>对，还是刚刚那个视频。下次一定。
 
 ## 咋弄几个假人出来、模拟实际情况啊？
 
-<https://www.youtube.com/watch?v=Lt-ooRGpLz4&t=1685s> 对，还是这个视频，在第 1685 秒。下次也不一定。
+[哔哩哔哩（熟肉）](https://www.bilibili.com/video/BV1hE411D7um?t=1685s)
+[Youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4&t=1685s]
+
+>对，还是这个视频，在第 1685 秒。下次也不一定。
 
 ## [服务端管理和 carpet.conf 文件](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/wiki/Server-Configuration-File-(carpet.conf))
 
