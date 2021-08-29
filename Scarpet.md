@@ -22,7 +22,7 @@ Scarpet 内置在地毯模组中。你可以在[原 repo 中的 release 页](htt
 
 ### 教练！我想学 Scarpet，但是没有集成环境？
 
-没问题！[这里](https://www.github.com/HeartyYF/fabric-carpet-Wiki-CN/tree/master/docs/scarpet/Documentation.md)有详细的说明文档。只要愿意花时间练习，你会成功的。毅力是成功的基石。（此刻我感觉我苏格拉底上身了）（文档已经在翻译中了。）
+没问题！[这里](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/tree/master/docs/scarpet/Documentation.md)有详细的说明文档。只要愿意花时间练习，你会成功的。毅力是成功的基石。（此刻我感觉我苏格拉底上身了）（文档已经在翻译中了。）
 
 #### 如何让开发变得更简单？
 
