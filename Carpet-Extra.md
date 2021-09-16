@@ -189,7 +189,7 @@
 * 分类：`EXTRAS`, `FEATURE`, `EXPERIMENTAL`  
   
 ## reloadSuffocationFix
-不会在重载是把生物卡到方块里去。  
+不会在重载时把生物卡到方块里去。  
 生物行为略有差异。修复 MC-2025  
 * 类型：`boolean`  
 * 默认值：`false`  
@@ -197,7 +197,7 @@
 * 分类：`EXTRAS`, `BUGFIX`, `EXPERIMENTAL`  
   
 ## renewableLava
-被六块熔岩源头包围的黑曜石有几率转化为熔岩  
+被六个岩浆源包围的黑曜石有几率转化为熔岩  
 由 Skyrising 实现  
 * 类型：`boolean`  
 * 默认值：`false`  
@@ -205,7 +205,7 @@
 * 分类：`EXTRAS`, `EXPERIMENTAL`, `FEATURE`  
   
 ## renewablePackedIce
-落下的铁砧压碎多块冰，形成浮冰  
+落下的铁砧压碎多块冰之后，形成浮冰（注：经过测试，为压碎3块冰之后会将最后一块冰替换为浮冰）
 * 类型：`boolean`  
 * 默认值：`false`  
 * 有效值：`true`, `false`  
