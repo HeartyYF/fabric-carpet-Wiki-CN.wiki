@@ -441,7 +441,7 @@ TNT 在同一位置或液体中爆炸造成的延迟更小
 * 分类：`CREATIVE`  
   
 ## superSecretSetting
-Gbhs sgnf sadsgras fhskdpri!（译注：不能理解）  
+Gbhs sgnf sadsgras fhskdpri!（译注：不能理解，但可推测用于测试，至少...会使执行失败的命令输出堆栈踪迹）  
 * 类型：`boolean`  
 * 默认值：`false`  
 * 有效值：`true`, `false`  
